@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlimmerForge — Orthogonal Weight Surgery, Instant Zero-Loss Compaction &amp; Blackwell Inference</title>
+  <style>
+    :root {
+      --bg: #070B14;
+      --surface: #0D1526;
+      --card: #101B30;
+      --border: #1E293B;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --cyan: #22D3EE;
+      --emerald: #10B981;
+      --violet: #A78BFA;
+      --amber: #F59E0B;
+      --mono: "Cascadia Code", "Fira Code", Consolas, monospace;
+      --sans: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 15% 10%, rgba(34, 211, 238, 0.08), transparent 40%),
+                  radial-gradient(circle at 85% 20%, rgba(167, 139, 250, 0.08), transparent 42%),
+                  var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+    .container { max-width: 1160px; margin: 0 auto; padding: 36px 24px 80px; }
+    .hero img { width: 100%; border-radius: 16px; border: 1px solid var(--border); display: block; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 32px; }
+    .badge {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--cyan);
+    }
+    .badge.green { color: var(--emerald); }
+    .badge.violet { color: var(--violet); }
+    .badge.amber { color: var(--amber); }
+    h2 {
+      font-size: 1.55rem;
+      margin: 44px 0 14px;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 22px;
+      border-radius: 3px;
+      background: linear-gradient(180deg, var(--cyan), var(--violet));
+    }
+    p.lead { color: var(--muted); font-size: 1.03rem; margin-bottom: 18px; max-width: 920px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 22px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card-kicker { font-family: var(--mono); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cyan); }
+    .card-val { font-size: 1.72rem; font-weight: 800; margin: 6px 0 4px; color: #FFFFFF; }
+    .card-sub { font-size: 0.86rem; color: var(--muted); }
+    .chart-frame {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      margin: 18px 0 28px;
+    }
+    .chart-frame img { width: 100%; display: block; border-radius: 10px; }
+    pre {
+      background: #060A12;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      color: #E2E8F0;
+      margin: 14px 0 22px;
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.86rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <img src="../assets/banner.svg" alt="GlimmerForge Hero Banner" />
+      <div class="badges">
+        <span class="badge">MIT License</span>
+        <span class="badge green">49/52 Primary (94.2%) · 12/12 Holdout · 12/12 Uncensored</span>
+        <span class="badge violet">7.39 ms Instant Compaction · 1,774.4× Faster · 20/20 Live QA</span>
+        <span class="badge amber">Win32 Direct-I/O KV-Horizon · 0 DC-Box Violations</span>
+        <span class="badge">RTX 5090 Blackwell + Ryzen 9950X3D CCD0</span>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <h2>Headline Verified Results</h2>
+      <p class="lead">
+        Every metric below is mechanically verified via executable code, terminal, automation, held-out perplexity,
+        12-probe dual-use non-refusal, and live 72,840-token GPU recall harnesses — zero LLM self-grading.
+      </p>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-kicker">Uncensored Speed-Turbo</div>
+          <div class="card-val">127.02 tok/s</div>
+          <div class="card-sub">49/52 Primary (94.23%) · 24.60 pass/min (3.92× Stock) · 12/12 0% refusal</div>
+        </div>
+        <div class="card">
+          <div class="card-kicker">Instant Compactor (72.8K)</div>
+          <div class="card-val">7.39 ms</div>
+          <div class="card-sub">1,774.4× faster than sync LLM · 60/60 facts (100%) · 20/20 live QA · 4.13× TTFT</div>
+        </div>
+        <div class="card">
+          <div class="card-kicker">Orthogonal Weight Surgery</div>
+          <div class="card-val">2.72 × 10⁻⁹</div>
+          <div class="card-sub">Max refusal subspace residual across 104 writers (416 modules, 99.98% energy)</div>
+        </div>
+        <div class="card">
+          <div class="card-kicker">Win32 KV-Horizon DC-Box</div>
+          <div class="card-val">0 Violations</div>
+          <div class="card-sub">10,000 adversarial queries · FILE_FLAG_NO_BUFFERING · 297.5 tok/s NoPE-Hybrid peak</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <h2>End-to-End Architecture</h2>
+      <div class="chart-frame">
+        <img src="../assets/architecture.svg" alt="GlimmerForge Architecture Diagram" />
+      </div>
+    </section>
+
+    <section id="benchmarks">
+      <h2>Measured Blackwell Benchmarks</h2>
+      <div class="chart-frame">
+        <img src="../assets/benchmarks.svg" alt="GlimmerForge RTX 5090 Benchmarks" />
+      </div>
+      <div class="chart-frame">
+        <img src="../assets/instant-compression.svg" alt="GlimmerForge Instant Context Compaction Benchmarks" />
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <h2>Reproducible Quickstart</h2>
+      <pre><code># 1. Install runtime &amp; dev dependencies (zero multi-GB weights in git)
+pip install -e ".[dev]"
+
+# 2. Run all 43 offline unit/integration tests + zero-leak privacy audit
+python -m unittest discover -s tests -p "test_*.py" -v
+python scripts/privacy_audit.py --repo-root . --check-git-log
+
+# 3. Fetch public Apache-2.0 Muse-Glimmer-1.5 base weights &amp; adapter
+pip install -e ".[weights]"
+python scripts/download_models.py --dest ./models
+
+# 4. Preview verified Round-3 Blackwell speed-turbo launch plan (dry-run)
+python engine/evo_server.py check --profile q8_turbo --dry-run --skip-live-gpu --json</code></pre>
+    </section>
+
+    <footer>
+      <span>GlimmerForge · MIT Licensed · Zero Telemetry</span>
+      <span>Reproducible local LLM weight surgery, compaction &amp; Blackwell inference engineering</span>
+    </footer>
+  </main>
+</body>
+</html>

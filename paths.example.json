@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to paths.json (gitignored) or override any field via GLIMMERFORGE_* environment variables.",
+  "workdir": "./workdir",
+  "weights_root": "./models",
+  "llama_bin_dir": "./llama.cpp/build/bin",
+  "base_bf16_gguf": "./models/glimmer-1.5-bf16.gguf",
+  "base_q8_gguf": "./models/glimmer-1.5-Q8_0.gguf",
+  "mmproj_gguf": "./models/mmproj-glimmer-1.5-bf16.gguf",
+  "dflash_gguf": "./models/dflash-glimmer-1.5.gguf",
+  "chat_template": "./models/chat_template.jinja",
+  "model_config": "./models/config.json",
+  "abliteration_edit": "./models/abliteration_edit.safetensors",
+  "adapter_dir": "./models/adapters/pi-agent-v4",
+  "kv_horizon_dir": "./workdir/kv-horizon-l4",
+  "busy_process_guard": []
+}

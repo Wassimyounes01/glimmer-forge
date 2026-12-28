@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glimmer-forge"
+version = "0.3.0"
+description = "Uncensored orthogonal weight surgery, instant zero-loss context compaction, Win32 KV-Horizon, and Blackwell inference acceleration for Muse-Glimmer-1.5"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "GlimmerForge Maintainers", email = "maintainers@glimmerforge.dev" },
+]
+keywords = [
+    "llm",
+    "llama-cpp",
+    "blackwell",
+    "rtx-5090",
+    "kv-cache",
+    "speculative-decoding",
+    "context-compression",
+    "muse-glimmer",
+    "abliteration",
+    "lora-merge",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+weights = [
+    "torch>=2.4.0",
+    "safetensors>=0.4.0",
+    "gguf>=0.10.0",
+    "huggingface-hub>=0.25.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://glimmerforge.dev"
+Documentation = "https://glimmerforge.dev/docs"
+
+[tool.setuptools.packages.find]
+include = ["weights*", "engine*", "compression*", "evoloop*", "benchmarks*"]
+exclude = ["tests*", "scripts*", "docs*", "assets*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

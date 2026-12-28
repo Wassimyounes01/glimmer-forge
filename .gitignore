@@ -1,0 +1,54 @@
+# Model weights, adapters, importance matrices, and binary artifacts (NEVER commit)
+*.gguf
+*.safetensors
+*.imatrix
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.hkv
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.convert/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local workstation configs, secrets, logs, runtime state
+paths.json
+.env
+.env.*
+*.log
+*.err
+*.out
+*.db
+*.sqlite
+*.sqlite3
+*.lock
+STOP
+pause.flag
+
+# Runtime outputs & scratch directories
+engine/logs/
+engine/evo_server_*.json
+evoloop/state/
+weights/builds/
+weights/imatrix/
+kv-horizon-l4/
+.tmp/
+tmp/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

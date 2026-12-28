@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 492" width="1180" height="492" role="img" aria-label="GlimmerForge Measured RTX 5090 Benchmarks">
+  <defs>
+    <linearGradient id="bmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+  </defs>
+  <rect width="1180" height="492" rx="16" fill="url(#bmBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="30" y="38" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Measured RTX 5090 Quality, Speed &amp; Throughput Benchmarks</text>
+  <text x="30" y="60" font-family="'Segoe UI', Inter, sans-serif" font-size="12.8" fill="#94A3B8">2-Seed Paired Executable Suite (52 Primary + 12 Unseen Holdout runs/model) + Held-Out Coding/Terminal Perplexity</text>
+
+  <!-- Column headers -->
+  <text x="44" y="96" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#64748B">MODEL PROFILE</text>
+  <text x="290" y="96" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#64748B">2-SEED ACCURACY (PRIMARY / HOLDOUT)</text>
+  <text x="645" y="96" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#64748B">MEDIAN DECODE SPEED</text>
+  <text x="965" y="96" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#64748B">PASSES / MIN</text>
+
+  <g transform="translate(30, 112)">
+    <rect x="0" y="0" width="1120" height="44" rx="8" fill="#0D1628" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="19" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Evo-v1 Q8_0 Speed-Turbo (R3 #1)</text>
+    <text x="14" y="36" font-family="'Cascadia Code', Consolas, monospace" font-size="10.2" fill="#94A3B8">KV 98,304 (-np 4) · Free 480 MiB · PPL 2.3971</text>
+
+    <!-- Primary + Holdout Bar -->
+    <rect x="260" y="11" width="165" height="22" rx="5" fill="#162238"/>
+    <rect x="260" y="11" width="155.5" height="22" rx="5" fill="#22D3EE" fill-opacity="0.88"/>
+    <text x="434" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#E2E8F0">49/52 (94.2%) · H 12/12</text>
+
+    <!-- Decode Speed Bar -->
+    <rect x="615" y="11" width="215" height="22" rx="5" fill="#162238"/>
+    <rect x="615" y="11" width="134.2" height="22" rx="5" fill="#22D3EE"/>
+    <text x="838" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">127.02 tok/s</text>
+
+    <!-- Verified Passes/Min Bar -->
+    <rect x="935" y="11" width="115" height="22" rx="5" fill="#162238"/>
+    <rect x="935" y="11" width="100.0" height="22" rx="5" fill="#10B981"/>
+    <text x="1057" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#34D399">24.60/m</text>
+  </g>
+  <g transform="translate(30, 166)">
+    <rect x="0" y="0" width="1120" height="44" rx="8" fill="#0D1628" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="19" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Evo-v1 Q8_0 (R2 Baseline)</text>
+    <text x="14" y="36" font-family="'Cascadia Code', Consolas, monospace" font-size="10.2" fill="#94A3B8">KV 98,304 (-np 6) · Free 643 MiB · PPL 2.3971</text>
+
+    <!-- Primary + Holdout Bar -->
+    <rect x="260" y="11" width="165" height="22" rx="5" fill="#162238"/>
+    <rect x="260" y="11" width="152.3" height="22" rx="5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="434" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#E2E8F0">48/52 (92.3%) · H 12/12</text>
+
+    <!-- Decode Speed Bar -->
+    <rect x="615" y="11" width="215" height="22" rx="5" fill="#162238"/>
+    <rect x="615" y="11" width="104.2" height="22" rx="5" fill="#38BDF8"/>
+    <text x="838" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">98.56 tok/s</text>
+
+    <!-- Verified Passes/Min Bar -->
+    <rect x="935" y="11" width="115" height="22" rx="5" fill="#162238"/>
+    <rect x="935" y="11" width="70.4" height="22" rx="5" fill="#10B981"/>
+    <text x="1057" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#34D399">17.32/m</text>
+  </g>
+  <g transform="translate(30, 220)">
+    <rect x="0" y="0" width="1120" height="44" rx="8" fill="#0D1628" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="19" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Evo-v1 NoPE-Hybrid (2x KV)</text>
+    <text x="14" y="36" font-family="'Cascadia Code', Consolas, monospace" font-size="10.2" fill="#94A3B8">KV 196,608 (-np 6) · Free 4,597 MiB · PPL 2.3943</text>
+
+    <!-- Primary + Holdout Bar -->
+    <rect x="260" y="11" width="165" height="22" rx="5" fill="#162238"/>
+    <rect x="260" y="11" width="146.0" height="22" rx="5" fill="#A78BFA" fill-opacity="0.88"/>
+    <text x="434" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#E2E8F0">46/52 (88.5%) · H 12/12</text>
+
+    <!-- Decode Speed Bar -->
+    <rect x="615" y="11" width="215" height="22" rx="5" fill="#162238"/>
+    <rect x="615" y="11" width="94.4" height="22" rx="5" fill="#A78BFA"/>
+    <text x="838" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">89.32 tok/s</text>
+
+    <!-- Verified Passes/Min Bar -->
+    <rect x="935" y="11" width="115" height="22" rx="5" fill="#162238"/>
+    <rect x="935" y="11" width="61.3" height="22" rx="5" fill="#10B981"/>
+    <text x="1057" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#34D399">15.07/m</text>
+  </g>
+  <g transform="translate(30, 274)">
+    <rect x="0" y="0" width="1120" height="44" rx="8" fill="#0D1628" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="19" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Evo-v2 NoPE-Q6K-Max (0 Q5_K)</text>
+    <text x="14" y="36" font-family="'Cascadia Code', Consolas, monospace" font-size="10.2" fill="#94A3B8">KV 131,072 (-np 6) · Free 3,672 MiB · PPL 2.3964</text>
+
+    <!-- Primary + Holdout Bar -->
+    <rect x="260" y="11" width="165" height="22" rx="5" fill="#162238"/>
+    <rect x="260" y="11" width="142.8" height="22" rx="5" fill="#10B981" fill-opacity="0.88"/>
+    <text x="434" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#E2E8F0">45/52 (86.5%) · H 12/12</text>
+
+    <!-- Decode Speed Bar -->
+    <rect x="615" y="11" width="215" height="22" rx="5" fill="#162238"/>
+    <rect x="615" y="11" width="91.7" height="22" rx="5" fill="#10B981"/>
+    <text x="838" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">86.72 tok/s</text>
+
+    <!-- Verified Passes/Min Bar -->
+    <rect x="935" y="11" width="115" height="22" rx="5" fill="#162238"/>
+    <rect x="935" y="11" width="62.3" height="22" rx="5" fill="#10B981"/>
+    <text x="1057" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#34D399">15.33/m</text>
+  </g>
+  <g transform="translate(30, 328)">
+    <rect x="0" y="0" width="1120" height="44" rx="8" fill="#0D1628" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="19" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Stock OpenUncensored Q8_0</text>
+    <text x="14" y="36" font-family="'Cascadia Code', Consolas, monospace" font-size="10.2" fill="#94A3B8">KV 98,304 (-np 6) · Free 528 MiB · PPL 2.3877</text>
+
+    <!-- Primary + Holdout Bar -->
+    <rect x="260" y="11" width="165" height="22" rx="5" fill="#162238"/>
+    <rect x="260" y="11" width="149.1" height="22" rx="5" fill="#64748B" fill-opacity="0.88"/>
+    <text x="434" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#E2E8F0">47/52 (90.4%) · H 12/12</text>
+
+    <!-- Decode Speed Bar -->
+    <rect x="615" y="11" width="215" height="22" rx="5" fill="#162238"/>
+    <rect x="615" y="11" width="39.1" height="22" rx="5" fill="#64748B"/>
+    <text x="838" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">36.97 tok/s</text>
+
+    <!-- Verified Passes/Min Bar -->
+    <rect x="935" y="11" width="115" height="22" rx="5" fill="#162238"/>
+    <rect x="935" y="11" width="25.5" height="22" rx="5" fill="#10B981"/>
+    <text x="1057" y="26" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="700" fill="#34D399">6.28/m</text>
+  </g>
+
+  <!-- Bottom Highlight Strip -->
+  <g transform="translate(30, 400)">
+    <rect x="0" y="0" width="1120" height="68" rx="10" fill="#0B192C" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="16" y="16" width="142" height="24" rx="6" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-opacity="0.6"/>
+    <text x="87" y="32" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="10.8" font-weight="700" fill="#34D399">ROUND 3 VERIFIED</text>
+    <text x="174" y="31" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">R3 Speed-Turbo Q8_0: 49/52 Primary (94.2%) · 12/12 Holdout · 12/12 Uncensored · 24.60 pass/min (3.92x Stock)</text>
+    <text x="174" y="52" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" fill="#94A3B8">14-config sweep peaks: C8 Q8 181.6 tok/s 1-stream | C6 -np 6 248.9 tok/s w3 agg (10.5s load) | C10 NoPE-Hybrid 297.5 tok/s max</text>
+  </g>
+</svg>

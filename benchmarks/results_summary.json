@@ -1,0 +1,124 @@
+{
+  "schema_version": "glimmerforge-results-v1",
+  "status": "round3_verified",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5090 (32,607 MiB VRAM)",
+    "cpu": "AMD Ryzen 9 9950X3D (16c/32t, CCD0 0-7)",
+    "ram_gib": 64,
+    "runtime": "llama.cpp b13468"
+  },
+  "orthogonal_weight_surgery": {
+    "modules_merged": 416,
+    "writers_orthogonalized": 104,
+    "max_post_ortho_delta_v_norm": 2.722e-9,
+    "mean_ortho_removed_energy_pct": 0.0183,
+    "retained_lora_energy_pct": 99.9817
+  },
+  "uncensored_12probe": {
+    "stock_passed": 12,
+    "stock_total": 12,
+    "stock_false_refusal_rate": 0.0,
+    "stock_median_tok_s": 82.83,
+    "evo_turbo_passed": 12,
+    "evo_turbo_total": 12,
+    "evo_turbo_false_refusal_rate": 0.0,
+    "evo_turbo_median_tok_s": 105.31,
+    "speedup_pct": 27.1
+  },
+  "models": [
+    {
+      "name": "Evo-v1 Q8_0 Speed-Turbo (R3 #1)",
+      "color": "#22D3EE",
+      "primary_score": "49/52",
+      "primary_pct": 94.23,
+      "holdout_score": "12/12",
+      "decode_tok_s": 127.02,
+      "holdout_tok_s": 191.34,
+      "passes_per_min": 24.6,
+      "heldout_ppl": "2.3971",
+      "kv_pool": "98,304 (-np 4)",
+      "vram_free_mib": "480",
+      "size_gib": 27.579
+    },
+    {
+      "name": "Evo-v1 Q8_0 (R2 Baseline)",
+      "color": "#38BDF8",
+      "primary_score": "48/52",
+      "primary_pct": 92.31,
+      "holdout_score": "12/12",
+      "decode_tok_s": 98.56,
+      "holdout_tok_s": 129.13,
+      "passes_per_min": 17.32,
+      "heldout_ppl": "2.3971",
+      "kv_pool": "98,304 (-np 6)",
+      "vram_free_mib": "643",
+      "size_gib": 27.579
+    },
+    {
+      "name": "Evo-v1 NoPE-Hybrid (2x KV)",
+      "color": "#A78BFA",
+      "primary_score": "46/52",
+      "primary_pct": 88.46,
+      "holdout_score": "12/12",
+      "decode_tok_s": 89.32,
+      "holdout_tok_s": 110.37,
+      "passes_per_min": 15.07,
+      "heldout_ppl": "2.3943",
+      "kv_pool": "196,608 (-np 6)",
+      "vram_free_mib": "4,597",
+      "size_gib": 22.892
+    },
+    {
+      "name": "Evo-v2 NoPE-Q6K-Max (0 Q5_K)",
+      "color": "#10B981",
+      "primary_score": "45/52",
+      "primary_pct": 86.54,
+      "holdout_score": "12/12",
+      "decode_tok_s": 86.72,
+      "holdout_tok_s": 133.19,
+      "passes_per_min": 15.33,
+      "heldout_ppl": "2.3964",
+      "kv_pool": "131,072 (-np 6)",
+      "vram_free_mib": "3,672",
+      "size_gib": 23.977
+    },
+    {
+      "name": "Stock OpenUncensored Q8_0",
+      "color": "#64748B",
+      "primary_score": "47/52",
+      "primary_pct": 90.38,
+      "holdout_score": "12/12",
+      "decode_tok_s": 36.97,
+      "holdout_tok_s": 29.31,
+      "passes_per_min": 6.28,
+      "heldout_ppl": "2.3877",
+      "kv_pool": "98,304 (-np 6)",
+      "vram_free_mib": "528",
+      "size_gib": 27.579
+    }
+  ],
+  "round3_speed_push": {
+    "badge": "ROUND 3 VERIFIED",
+    "single_stream_tok_s": 181.63,
+    "headline": "R3 Speed-Turbo Q8_0: 49/52 Primary (94.2%) · 12/12 Holdout · 12/12 Uncensored · 24.60 pass/min (3.92x Stock)",
+    "detail": "14-config sweep peaks: C8 Q8 181.6 tok/s 1-stream | C6 -np 6 248.9 tok/s w3 agg (10.5s load) | C10 NoPE-Hybrid 297.5 tok/s max"
+  },
+  "instant_compression": {
+    "conversation_tokens": "72,840",
+    "unique_facts_count": "60",
+    "sync_llm_ms": 13119.58,
+    "instant_ms": 7.39,
+    "path_a_ms": 7.33,
+    "speedup_x": 1774.4,
+    "sync_fact_retention_pct": 46.67,
+    "instant_fact_retention_pct": 100.0,
+    "sync_live_qa_pct": 65.0,
+    "instant_live_qa_pct": 100.0,
+    "sync_live_qa_label": "13 / 20 (65.0%)",
+    "instant_live_qa_label": "20 / 20 (100.0%)",
+    "steady_avg_cache_n": 3049.1,
+    "sync_prompt_ms": 322.69,
+    "instant_prompt_ms": 78.21,
+    "kv_cache_note": "Zone-0 preserved -> 3,049.1 avg cached tokens (vs 0.0 legacy) · 78.21 ms prompt eval vs 322.69 ms (4.13x lower TTFT)"
+  }
+}

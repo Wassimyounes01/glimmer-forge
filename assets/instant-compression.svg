@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 390" width="1180" height="390" role="img" aria-label="GlimmerForge Instant Context Compaction Benchmarks">
+  <defs>
+    <linearGradient id="icBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#11162B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1180" height="390" rx="16" fill="url(#icBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="30" y="38" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Instant Context Compaction: 60K+ Token Long-Conversation Proof</text>
+  <text x="30" y="60" font-family="'Segoe UI', Inter, sans-serif" font-size="12.8" fill="#94A3B8">Benchmark: 72,840 tokens · 60 unique facts (ports, SHA-256s, paths, mid-session overrides, tool logs) · 20 live QA probes</text>
+
+  <!-- Panel 1: Foreground Latency -->
+  <g transform="translate(30, 86)">
+    <rect x="0" y="0" width="362" height="218" rx="12" fill="#0D1628" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#C4B5FD">FOREGROUND COMPACTION WALL TIME</text>
+    <text x="18" y="48" font-family="'Cascadia Code', Consolas, monospace" font-size="11" fill="#94A3B8">Lower is better (ms blocked before next turn)</text>
+
+    <text x="18" y="84" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Sync LLM Prose Compaction</text>
+    <rect x="18" y="92" width="326" height="24" rx="6" fill="#172033"/>
+    <rect x="18" y="92" width="310.0" height="24" rx="6" fill="#F43F5E" fill-opacity="0.82"/>
+    <text x="26" y="108" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFF1F2">13,119.6 ms</text>
+
+    <text x="18" y="144" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#34D399">GlimmerForge InstantCompactor</text>
+    <rect x="18" y="152" width="326" height="24" rx="6" fill="#172033"/>
+    <rect x="18" y="152" width="10.0" height="24" rx="6" fill="#10B981"/>
+    <text x="36.0" y="168" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#34D399">7.39 ms (1,774× faster)</text>
+
+    <text x="18" y="202" font-family="'Cascadia Code', Consolas, monospace" font-size="10.8" fill="#38BDF8">Zero synchronous LLM wait on hot path</text>
+  </g>
+
+  <!-- Panel 2: Deterministic Unique Fact Retention -->
+  <g transform="translate(409, 86)">
+    <rect x="0" y="0" width="362" height="218" rx="12" fill="#0D1628" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#38BDF8">UNIQUE FACT RETENTION (60 FACTS)</text>
+    <text x="18" y="48" font-family="'Cascadia Code', Consolas, monospace" font-size="11" fill="#94A3B8">Exact paths, hashes, ports, overrides survived</text>
+
+    <text x="18" y="84" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Sync LLM Prose Compaction</text>
+    <rect x="18" y="92" width="326" height="24" rx="6" fill="#172033"/>
+    <rect x="18" y="92" width="152.1" height="24" rx="6" fill="#F59E0B" fill-opacity="0.85"/>
+    <text x="26" y="108" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#080D18">46.7%</text>
+
+    <text x="18" y="144" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#34D399">GlimmerForge InstantCompactor</text>
+    <rect x="18" y="152" width="326" height="24" rx="6" fill="#172033"/>
+    <rect x="18" y="152" width="326.0" height="24" rx="6" fill="#10B981"/>
+    <text x="26" y="168" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#052E16">100.0% (ZERO DROPPED FACTS)</text>
+
+    <text x="18" y="202" font-family="'Cascadia Code', Consolas, monospace" font-size="10.8" fill="#94A3B8">U &gt; T &gt; A trust rings + entity-field supersession</text>
+  </g>
+
+  <!-- Panel 3: Live GPU Post-Compression QA Accuracy -->
+  <g transform="translate(788, 86)">
+    <rect x="0" y="0" width="362" height="218" rx="12" fill="#0D1628" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#34D399">LIVE GPU RECALL QA (20 PROBES)</text>
+    <text x="18" y="48" font-family="'Cascadia Code', Consolas, monospace" font-size="11" fill="#94A3B8">End-to-end live Evo-v1-Q8_0 accuracy post-compact</text>
+
+    <text x="18" y="84" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">After Sync LLM Compaction</text>
+    <rect x="18" y="92" width="326" height="24" rx="6" fill="#172033"/>
+    <rect x="18" y="92" width="211.9" height="24" rx="6" fill="#64748B"/>
+    <text x="26" y="108" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">13 / 20 (65.0%)</text>
+
+    <text x="18" y="144" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#34D399">After InstantCompactor</text>
+    <rect x="18" y="152" width="326" height="24" rx="6" fill="#172033"/>
+    <rect x="18" y="152" width="326.0" height="24" rx="6" fill="#22D3EE"/>
+    <text x="26" y="168" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#082F49">20 / 20 (100.0%)</text>
+
+    <text x="18" y="202" font-family="'Cascadia Code', Consolas, monospace" font-size="10.8" fill="#34D399">Zero quality loss · Higher exact-fact recall</text>
+  </g>
+
+  <!-- Bottom KV-Cache Bar -->
+  <g transform="translate(30, 320)">
+    <rect x="0" y="0" width="1120" height="50" rx="10" fill="#0C172B" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="18" y="30" font-family="'Cascadia Code', Consolas, monospace" font-size="11.8" fill="#E2E8F0">KV-PREFIX CACHE INVARIANT: <tspan fill="#38BDF8" font-weight="700">Zone-0 preserved -&gt; 3,049.1 avg cached tokens (vs 0.0 legacy) · 78.21 ms prompt eval vs 322.69 ms (4.13x lower TTFT)</tspan></text>
+  </g>
+</svg>

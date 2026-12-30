@@ -16,6 +16,18 @@ In the included test a tool reports port `9417` and the assistant guesses `9999`
 
 The performance figures describe particular workloads and hardware. A different machine or conversation needs a fresh measurement.
 
+## Can a correction survive a long conversation?
+
+A chat summary can keep two versions of a setting with no clear indication of which one still applies. Reading the latest answer alone hides the mistake.
+
+**Worked example** — Start with a fictional service using port `8100`. Add a correction to `8200` and several unrelated notes. Ask which port is current. Inspect the facts retrieved before the model replies. Repeat with no correction as a control. The first answer should be `8200` and the control should still say `8100`.
+
+**What you gain** — Checking the retrieved facts separates a memory error from a model misreading good evidence. Keep the same conversation and question when you compare settings.
+
+**When to keep it simple** — For a two-message exchange, read the correction directly. A passing example cannot establish that every long conversation will retain every detail.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22D3EE?style=for-the-badge" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-38BDF8?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11 | 3.12" />
@@ -119,8 +131,7 @@ Zero multi-GB model weights are stored in git. Configure paths via `GLIMMERFORGE
 ### 1. Install & Verify Offline (No GPU Needed)
 
 ```bash
-git clone https://github.com/<owner>/glimmer-forge.git
-cd glimmer-forge
+# Open a terminal inside the extracted project folder.
 
 python -m venv .venv
 # Windows: .venv\Scripts\activate

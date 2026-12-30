@@ -2,6 +2,20 @@
   <img src="assets/banner.svg" alt="GlimmerForge Banner" width="100%" />
 </p>
 
+If a local AI assistant forgets a correction in a long chat, GlimmerForge gives you a way to test what it kept. The project also includes local model experiments and benchmarks so you can separate conversation problems from hardware performance.
+
+## Which version of a fact will the assistant remember?
+
+In the included test a tool reports port `9417` and the assistant guesses `9999`. The saved fact favors the tool result. A user then corrects the port to `9642`. The next lookup returns the correction and drops the earlier value from the matching results.
+
+- **Check memory quality** — Insert a correction among many similar notes and check which value the assistant would receive when the subject comes up again.
+- **Compare local setups** — Read the hardware and scoring conditions before comparing a speed figure with your own machine. Check which tasks still passed at that setting.
+
+> [!TIP]
+> Read [the first fact-recall test](tests/test_compression.py) and [the measurement notes](docs/BENCHMARK-METHODOLOGY.md). You can follow the example without downloading a model.
+
+The performance figures describe particular workloads and hardware. A different machine or conversation needs a fresh measurement.
+
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22D3EE?style=for-the-badge" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-38BDF8?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11 | 3.12" />
